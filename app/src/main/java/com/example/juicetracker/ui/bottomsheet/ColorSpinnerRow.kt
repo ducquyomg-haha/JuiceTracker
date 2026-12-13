@@ -67,6 +67,7 @@ fun ColorSpinnerRow(
                 }
             },
             update = { spinner ->
+                spinner.onItemSelectedListener = null
                 spinner.setSelection(colorSpinnerPosition)
                 spinner.onItemSelectedListener = SpinnerAdapter(onColorChange)
             }
